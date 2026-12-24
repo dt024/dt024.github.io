@@ -2,13 +2,14 @@
 ---
 
 @inproceedings{nguyen2027coupled,
-  abbr              = {AAMAS Findings},
+  abbr              = {AAMAS},
   bibtex_show       = {true},
   title             = {Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment},
   author            = {Nguyen, Tuan and Ta, The-Anh and Tran-Thanh, Long},
-  booktitle         = {Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
+  booktitle         = {International Conference on Autonomous Agents and Multiagent Systems (AAMAS)},
   year              = {2027},
   arxiv             = {2612.38706},
+  selected          = {true},
   abstract          = {Deploying LLM agents often requires selecting responses that are helpful and meet relevant safety requirements. Approaches that score helpfulness and safety independently can miss whether a recommended action respects requirements of both sides: a response may state an appropriate warning while recommending an action that violates it. If two responses receive the same helpfulness and safety scores, a selection rule based only on those scores cannot tell them apart. We present Coupled Submodular Scoring (CoSS), a method for response selection based on the recent idea of submodular coupling in combinatorial optimisation. Submodularity captures diminishing returns, allowing requirements that cover the same information to share credit. Coupling extends the separate rules for valuing sets of helpful and safety requirements to a rule for valuing sets of requirement pairs. We assign each pair of one helpful and one safety requirement a score between 0 and 1 based on evidence in the answer, and CoSS combines these pair scores into a single response score, accounting for overlap among requirements. We compare CoSS with a weighted sum using the same answers and pair scores. The clearest difference appears when repeated content hides a missing step. On 200 constructed tasks requiring two actions, one answer covers both actions and the other repeats the first and omits the second. Under randomly sampled importance orders, the weighted sum prefers the complete answer in 42.9\% of task-order comparisons, whereas CoSS does so in 100\%. On real model answers, across nine importance orders estimated by an LLM, the selected answer changes in 2.5\% of candidate sets for CoSS and 8.1\% for the weighted sum, a 3.25-fold reduction.}
 }
 

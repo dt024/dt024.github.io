@@ -78,6 +78,7 @@ cv:
           - Deployed **deep learning on edge devices** for facial recognition in a productivity project, reaching 80% accuracy even with masks and cutting day-long video inference time to 5 hours.
 
     Selected Publications:
+      - bullet: "**Tuan Nguyen**, The-Anh Ta, Long Tran-Thanh. [Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment](https://arxiv.org/abs/2612.38706). *International Conference on Autonomous Agents and Multiagent Systems (AAMAS)*, 2027."
       - bullet: "**Tuan Nguyen**, Long Tran-Thanh. [Safety Game: Inference-Time Alignment of Black-Box LLMs via Constrained Optimization](https://openreview.net/forum?id=7Nn3SKS6yL). *International Conference on Machine Learning (ICML)*, 2026."
       - bullet: "Kiet Huynh, Minh Dao, **Tuan Nguyen**, Chi-Nguyen Tran, Phu-Hoa Pham, Quy Nguyen, Anh Han, Long Tran-Thanh. [Training-Free Cultural Alignment of Large Language Models via Persona Disagreement](https://arxiv.org/abs/2605.10843). *Advances in Neural Information Processing Systems (NeurIPS)*, 2026."
       - bullet: "**Tuan Nguyen**, Hirotada Honda, Takashi Sano, Vinh Nguyen, Shugo Nakamura, Tan Nguyen. [From Coupled Oscillators to Graph Neural Networks: Reducing Over-smoothing via a Kuramoto Model-based Approach](https://proceedings.mlr.press/v238/nguyen24c.html). *International Conference on Artificial Intelligence and Statistics (AISTATS)*, 2024."
