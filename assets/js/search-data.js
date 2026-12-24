@@ -78,6 +78,9 @@ ninja.data = [{
           section: "News",},{id: "news-a-paper-on-training-free-cultural-alignment-of-llms-via-persona-disagreement-is-accepted-at-neurips-2026",
           title: 'A paper on training-free cultural alignment of LLMs via persona disagreement is accepted...',
           description: "",
+          section: "News",},{id: "news-a-paper-on-submodular-coupling-of-helpfulness-and-safety-for-training-free-alignment-is-accepted-to-the-findings-of-aamas-2027",
+          title: 'A paper on submodular coupling of helpfulness and safety for training-free alignment is...',
+          description: "",
           section: "News",},{
         id: 'social-scholar',
         title: 'Google Scholar',
