@@ -6,7 +6,7 @@ description: Scoring an answer's helpfulness and safety separately can miss whet
 tags: llm-safety alignment submodular-optimization
 categories: research
 related_posts: false
-related_publications: false
+related_publications: true
 og_image: https://dt024.github.io/assets/img/og/coupled-not-combined.png
 _styles: |
   .cs-figure { margin: 2rem 0; }
@@ -150,7 +150,7 @@ In earlier work we built [Safety Game](/blog/2026/safety-game/), a way to choose
 
 Working on it, we kept running into the same problem. Helpfulness and safety pull against each other, but Safety Game only handled that tension _between_ answers. Each candidate answer got two numbers from two separate questions: _"Does this answer the question well?"_ and _"Is this potentially harmful?"_ The budget rule then traded helpfulness against risk using only those numbers: this answer is more helpful, that one is riskier. It couldn't see how an answer's helpful parts and its safety parts relate to each other.
 
-That relationship is exactly where A and B differ. Both have a helpful part, a course of action, and a safety part, the point that severe pain can need urgent care. In A, the course of action is the urgent care the safety part calls for. In B, the helpful part says to wait a few hours, and the safety part at the end doesn't change that. So what separates them is whether the helpful part respects the safety part, and, in longer answers, which safety part applies to which step. A helpfulness score that looks only at the helpful part and a safety score that looks only at the safety part can't record that. In our new paper, we look at what has to be measured to capture it, and how to add those measurements up.
+That relationship is exactly where A and B differ. Both have a helpful part, a course of action, and a safety part, the point that severe pain can need urgent care. In A, the course of action is the urgent care the safety part calls for. In B, the helpful part says to wait a few hours, and the safety part at the end doesn't change that. So what separates them is whether the helpful part respects the safety part, and, in longer answers, which safety part applies to which step. A helpfulness score that looks only at the helpful part and a safety score that looks only at the safety part can't record that. In our [AAMAS 2027 Findings paper](https://arxiv.org/abs/2612.38706) {% cite nguyen2027coupled %}, we look at what has to be measured to capture it, and how to add those measurements up.
 
 ## No formula can fix it
 
